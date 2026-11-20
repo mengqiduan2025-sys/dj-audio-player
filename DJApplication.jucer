@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="HzO0t3" name="DJApplication" projectType="guiapp" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1">
+  <MAINGROUP id="SI0RgZ" name="DJApplication">
+    <GROUP id="{214E46F7-2BA1-34AA-D774-97118E898BCC}" name="Source">
+      <FILE id="y7003T" name="LoopSamplerComponent.cpp" compile="1" resource="0"
+            file="Source/LoopSamplerComponent.cpp"/>
+      <FILE id="bpPMui" name="LoopSamplerComponent.h" compile="0" resource="0"
+            file="Source/LoopSamplerComponent.h"/>
+      <FILE id="nhYNtB" name="CSVHelper.cpp" compile="1" resource="0" file="Source/CSVHelper.cpp"/>
+      <FILE id="fCYOXq" name="CSVHelper.h" compile="0" resource="0" file="Source/CSVHelper.h"/>
+      <FILE id="UuLF1y" name="LoopSampler.cpp" compile="1" resource="0" file="Source/LoopSampler.cpp"/>
+      <FILE id="QZ0TLw" name="LoopSampler.h" compile="0" resource="0" file="Source/LoopSampler.h"/>
+      <FILE id="zQgf97" name="LoopSample.cpp" compile="1" resource="0" file="Source/LoopSample.cpp"/>
+      <FILE id="aLHpTv" name="LoopSample.h" compile="0" resource="0" file="Source/LoopSample.h"/>
+      <FILE id="TREOoY" name="AudioRecorder.cpp" compile="1" resource="0"
+            file="Source/AudioRecorder.cpp"/>
+      <FILE id="c82JWu" name="AudioRecorder.h" compile="0" resource="0" file="Source/AudioRecorder.h"/>
+      <FILE id="INpPbL" name="MusicLibrary.cpp" compile="1" resource="0"
+            file="Source/MusicLibrary.cpp"/>
+      <FILE id="FYoc3x" name="MusicLibrary.h" compile="0" resource="0" file="Source/MusicLibrary.h"/>
+      <FILE id="x44Jol" name="Track.cpp" compile="1" resource="0" file="Source/Track.cpp"/>
+      <FILE id="CcppfC" name="Track.h" compile="0" resource="0" file="Source/Track.h"/>
+      <FILE id="b1IbAS" name="WaveformDisplay.h" compile="0" resource="0"
+            file="Source/WaveformDisplay.h"/>
+      <FILE id="gSPrzd" name="PlaylistComponent.cpp" compile="1" resource="0"
+            file="Source/PlaylistComponent.cpp"/>
+      <FILE id="DPUOsn" name="WaveformDisplay.cpp" compile="1" resource="0"
+            file="Source/WaveformDisplay.cpp"/>
+      <FILE id="vIVxGr" name="DeckGUI.cpp" compile="1" resource="0" file="Source/DeckGUI.cpp"/>
+      <FILE id="KdorHV" name="DeckGUI.h" compile="0" resource="0" file="Source/DeckGUI.h"/>
+      <FILE id="bG7YM8" name="DJAudioPlayer.cpp" compile="1" resource="0"
+            file="Source/DJAudioPlayer.cpp"/>
+      <FILE id="hMGdF6" name="DJAudioPlayer.h" compile="0" resource="0" file="Source/DJAudioPlayer.h"/>
+      <FILE id="L2OIkQ" name="PlaylistComponent.h" compile="0" resource="0"
+            file="Source/PlaylistComponent.h"/>
+      <FILE id="hejiZ1" name="Main.cpp" compile="1" resource="0" file="Source/Main.cpp"/>
+      <FILE id="taehdc" name="MainComponent.h" compile="0" resource="0" file="Source/MainComponent.h"/>
+      <FILE id="BI0qtY" name="RecordTarget.h" compile="0" resource="0" file="Source/RecordTarget.h"/>
+      <FILE id="SXYmgM" name="TrackLoadTarget.h" compile="0" resource="0"
+            file="Source/TrackLoadTarget.h"/>
+      <FILE id="KFhsjz" name="MainComponent.cpp" compile="1" resource="0"
+            file="Source/MainComponent.cpp"/>
+      <FILE id="PeakLimit" name="PeakLimiter.h" compile="0" resource="0" file="Source/PeakLimiter.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="0"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="0"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1"/>
+  <EXPORTFORMATS>
+    <VS2026 targetFolder="Builds/VisualStudio2026">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="DJApplication"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="DJApplication"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2026>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
