@@ -164,3 +164,5 @@ AudioRecordingDemo; original source references and authorship comments remain in
 the relevant files. The public-copy playback controls, presets, position
 synchronisation, peak protection and repository preparation were refined with AI
 assistance. JUCE retains its own upstream licence terms.
+
+<img width="1842" height="1474" alt="image" src="https://github.com/user-attachments/assets/82d1909e-3bb4-4b2e-8c8f-d7b6d9c41f34" />
